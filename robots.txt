@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dugtungan-na.vercel.app/sitemap.xml
